@@ -35,7 +35,7 @@ geopandas>=1.1.4
 shapely>=2.0.0
 
 # Configuration and environment
-python-dotenv>=1.0.0
+python-dotenv>=1.2.4
 pyyaml>=6.0.3
 
 # Logging and monitoring
